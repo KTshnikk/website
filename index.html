@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#07090e">
-    <meta name="description" content="PiN - сайт проекта о городских локациях и прогулочных маршрутах.">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <title>PiN | Городские локации</title>
+    <meta name="description" content="PiN — учебный веб-сервис для поиска уединённых городских локаций и создания прогулочных маршрутов.">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <title>PiN — платформа городских локаций</title>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body id="top">
     <div class="page-glow page-glow-one"></div>
@@ -18,7 +18,7 @@
 
     <header class="site-header container">
         <nav class="navbar navbar-expand-xl navbar-dark navbar-pill" aria-label="Главная навигация">
-            <a class="navbar-brand brand-mark" href="/" aria-label="PiN, главная страница">
+            <a class="navbar-brand brand-mark" href="./" aria-label="PiN — на главную">
                 <span class="brand-icon"><i class="bi bi-geo-alt-fill"></i></span>
                 <span>PiN<span class="brand-dot">.</span></span>
             </a>
@@ -33,8 +33,7 @@
                     <a class="nav-link" href="#screenshots">Скриншоты</a>
                     <a class="nav-link" href="#analytics">Статистика</a>
                     <a class="nav-link" href="#blog">Блог</a>
-                    <a class="nav-link d-none" id="contribute-nav-link" href="#contributor-panel">Добавить материалы</a>
-                    <a class="nav-link admin-only d-none" href="#admin-panel">Управление</a>
+                    <a class="nav-link content-manager-only d-none" href="#admin-panel">Добавить материалы</a>
                     <button class="btn btn-auth ms-xl-2" id="open-auth-button" type="button" data-bs-toggle="modal" data-bs-target="#authModal">
                         <i class="bi bi-person-circle me-2"></i><span id="auth-button-label">Войти</span>
                     </button>
@@ -47,21 +46,21 @@
         <section class="container hero-section">
             <div class="row align-items-center gy-5">
                 <div class="col-lg-7">
-                    <div class="eyebrow"><span class="pulse-dot"></span> Учебный проект · 29.12.2026</div>
-                    <h1>Новые места рядом,<br><span class="gradient-text">маршруты по-своему.</span></h1>
-                    <p class="hero-lead">PiN - проект сайта для поиска интересных городских мест, создания маршрутов и обмена находками.</p>
+                    <div class="eyebrow"><span class="pulse-dot"></span> Учебный проект · статус на 29.12.2026</div>
+                    <h1>Город — это больше,<br><span class="gradient-text">чем привычные маршруты.</span></h1>
+                    <p class="hero-lead">PiN — платформа для поиска интересных и уединённых мест, создания прогулочных маршрутов и обмена находками с городским сообществом.</p>
                     <div class="hero-actions">
                         <a href="#about" class="btn btn-primary-custom">О проекте <i class="bi bi-arrow-up-right ms-2"></i></a>
                         <a href="#team" class="btn btn-ghost">Познакомиться с командой</a>
                     </div>
                     <div class="hero-meta">
-                        <span><i class="bi bi-check-circle"></i> Сформированы требования</span>
-                        <span><i class="bi bi-code-slash"></i> Проведено шесть спринтов</span>
+                        <span><i class="bi bi-check-circle"></i> Концепция и требования подготовлены</span>
+                        <span><i class="bi bi-code-slash"></i> Разрабатывается веб-прототип</span>
                     </div>
                 </div>
                 <div class="col-lg-5">
                     <div class="hero-visual glass-panel">
-                        <div class="visual-topline"><span>ПРОЕКТ PIN</span><span class="live-indicator">РАЗРАБОТКА</span></div>
+                        <div class="visual-topline"><span>PIN / CITY DISCOVERY</span><span class="live-indicator">PROJECT LOG</span></div>
                         <div class="map-preview" aria-label="Схематичное изображение карты с точками интереса">
                             <svg viewBox="0 0 520 360" role="img" aria-hidden="true">
                                 <defs>
@@ -84,7 +83,7 @@
                             <div class="map-label map-label-one"><i class="bi bi-pin-map-fill"></i><span>Новые места</span></div>
                             <div class="map-label map-label-two"><i class="bi bi-signpost-split"></i><span>Свои маршруты</span></div>
                         </div>
-                        <div class="visual-footer"><span><i class="bi bi-compass me-2"></i>Найди своё место в городе</span><span class="visual-coordinates">55°45' N · 37°37' E</span></div>
+                        <div class="visual-footer"><span><i class="bi bi-compass me-2"></i>Исследуй город по-своему</span><span class="visual-coordinates">55°45' N · 37°37' E</span></div>
                     </div>
                 </div>
             </div>
@@ -93,19 +92,23 @@
         <section class="container stats-strip" aria-label="Сводные показатели проекта">
             <div class="stat-card"><span class="stat-value" id="stat-team">11</span><span class="stat-label">участников команды</span></div>
             <div class="stat-card"><span class="stat-value" id="stat-users">12</span><span class="stat-label">учётных записей</span></div>
-            <div class="stat-card"><span class="stat-value" id="stat-posts">12</span><span class="stat-label">этапов в блоге</span></div>
-            <div class="stat-card"><span class="stat-value" id="stat-modules">8</span><span class="stat-label">функциональных модулей</span></div>
+            <div class="stat-card"><span class="stat-value" id="stat-posts">5</span><span class="stat-label">этапов в блоге</span></div>
+            <div class="stat-card"><span class="stat-value" id="stat-modules">6</span><span class="stat-label">функциональных модулей</span></div>
+        </section>
+
+        <section class="container storage-note" aria-label="Режим работы сайта">
+            <i class="bi bi-info-circle"></i> Эта версия опубликована как статический сайт GitHub Pages. Аккаунты, блог, модули и скриншоты сохраняются в браузере на этом устройстве и не синхронизируются с другими компьютерами. Вход и роли предназначены для демонстрации, а не для защиты реальных данных.
         </section>
 
         <section class="container content-section" id="about">
-            <div class="section-heading"><div><div class="section-kicker">01 / КОНЦЕПЦИЯ</div><h2>О проекте PiN</h2></div><p>Для чего нужен проект и что уже сделано.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">01 / КОНЦЕПЦИЯ</div><h2>О проекте PiN</h2></div><p>Знакомство с идеей, назначением и текущим состоянием разработки.</p></div>
             <div class="row g-4">
                 <div class="col-lg-7">
                     <article class="glass-panel about-main h-100">
                         <div class="icon-orb"><i class="bi bi-compass"></i></div>
-                        <h3>Находить интересные места</h3>
-                        <p>Идея PiN - собрать в одном месте городские локации, которые обычно трудно найти: тихие дворы, небольшие парки, смотровые площадки, необычные здания и места для встреч. В дальнейшем пользователь сможет просматривать такие места, фильтровать их и добавлять в свои маршруты.</p>
-                        <p class="mb-0">Сервис рассчитан на тех, кто хочет находить новые места в своём городе и делиться ими с другими.</p>
+                        <h3>Открывать город заново</h3>
+                        <p>PiN задуман как веб-сервис, который помогает находить неочевидные городские пространства: тихие дворы, небольшие парки, панорамные площадки, необычные здания и места для встреч. Пользователь сможет изучать локации, оценивать их по уровню уединённости и собирать собственные маршруты.</p>
+                        <p class="mb-0">Основная идея проекта — сделать поиск интересных мест удобнее и объединить людей, которым нравится исследовать город за пределами привычных туристических точек.</p>
                     </article>
                 </div>
                 <div class="col-lg-5">
@@ -113,11 +116,9 @@
                         <div class="fact-row"><span>Назначение</span><strong>Поиск локаций и прогулки</strong></div>
                         <div class="fact-row"><span>Целевая аудитория</span><strong>Горожане и исследователи</strong></div>
                         <div class="fact-row"><span>Формат</span><strong>Веб-приложение</strong></div>
-                        <div class="fact-row"><span>Технологии PiN</span><strong>React, Leaflet, Django, GeoDjango, PostgreSQL, PostGIS</strong></div>
-                        <div class="fact-row"><span>Взаимодействие</span><strong>REST API и роли пользователей</strong></div>
-                        <div class="fact-row"><span>Сайт команды</span><strong>Node.js, SQLite</strong></div>
-                        <div class="fact-row"><span>Репозиторий</span><strong><a href="https://github.com/Enoshima-san/PIN_map" target="_blank" rel="noopener">GitHub</a></strong></div>
-                        <div class="fact-row"><span>Текущий этап</span><strong class="text-cyan">Разработка и тестирование</strong></div>
+                        <div class="fact-row"><span>Технологии</span><strong>HTML, CSS, JavaScript, IndexedDB</strong></div>
+                        <div class="fact-row"><span>Взаимодействие</span><strong>Локальные данные и демонстрационные роли</strong></div>
+                        <div class="fact-row"><span>Текущий этап</span><strong class="text-cyan">Прототипирование и тестирование</strong></div>
                     </article>
                 </div>
             </div>
@@ -127,11 +128,11 @@
                 <div class="col-md-4"><article class="mini-feature"><span class="mini-feature-icon"><i class="bi bi-people"></i></span><h4>Сообщество</h4><p>Обмен находками, комментарии и проверка материалов.</p></article></div>
             </div>
             <div class="row g-3 mt-2">
-                <div class="col-lg-6"><article class="glass-panel h-100 p-4"><div class="section-kicker">ЦЕЛЬ ПРОЕКТА</div><h3 class="h5 mt-2">Упростить поиск мест</h3><p class="text-secondary small mb-0">Сделать каталог городских мест, добавить фильтры и дать возможность собирать маршруты.</p></article></div>
-                <div class="col-lg-6"><article class="glass-panel h-100 p-4"><div class="section-kicker">РЕШАЕМАЯ ЗАДАЧА</div><h3 class="h5 mt-2">Собрать информацию о местах в одном месте</h3><p class="text-secondary small mb-0">Сейчас такие места часто приходится искать в разных источниках. PiN должен собрать их в каталоге и помочь планировать прогулки.</p></article></div>
+                <div class="col-lg-6"><article class="glass-panel h-100 p-4"><div class="section-kicker">ЦЕЛЬ ПРОЕКТА</div><h3 class="h5 mt-2">Сделать городские открытия доступнее</h3><p class="text-secondary small mb-0">Предоставить пользователю единое пространство для поиска малоизвестных городских локаций, оценки их особенностей и планирования прогулок с учётом личных предпочтений.</p></article></div>
+                <div class="col-lg-6"><article class="glass-panel h-100 p-4"><div class="section-kicker">РЕШАЕМАЯ ЗАДАЧА</div><h3 class="h5 mt-2">Собрать разрозненную информацию в одном сервисе</h3><p class="text-secondary small mb-0">Проект должен упростить поиск мест, которые сложно обнаружить через обычные туристические подборки, и дать возможность фильтровать их, объединять в маршруты и делиться находками.</p></article></div>
             </div>
             <div class="project-status glass-panel mt-4">
-                <div><div class="section-kicker">ТЕКУЩЕЕ СОСТОЯНИЕ</div><h3>Разработка и тестирование программного продукта</h3><p class="mb-0">По рабочему плану проведено шесть спринтов с 17.09 по 10.12.2026. В каждом цикле команда занималась прототипом и разработкой программного продукта, тестировщики готовили сценарии и фиксировали результаты, а руководство разработчика обновлялось. В основном репозитории используется React и Leaflet на frontend, Django и GeoDjango на backend, PostgreSQL и PostGIS для геоданных. Построение маршрутов пока находится на уровне прототипа: для расчёта нужны дорожные данные и настройка топологии.</p></div>
+                <div><div class="section-kicker">ТЕКУЩЕЕ СОСТОЯНИЕ</div><h3>Прототипирование и тестирование</h3><p class="mb-0">Концепция, требования, состав команды и основные проектные разделы сформированы. Для демонстрации подготовлены описание проекта, команда, блог, функциональные модули, вход по тестовым аккаунтам и формы управления материалами. Основная карта и конструктор маршрутов развиваются отдельно в приложении PiN.</p></div>
                 <div class="status-side"><span class="status-pill status-progress">В работе</span><small>Обновлено: 29.12.2026</small></div>
             </div>
         </section>
@@ -142,7 +143,7 @@
         </section>
 
         <section class="container content-section" id="workspace">
-            <div class="section-heading"><div><div class="section-kicker">03 / ЛИЧНЫЙ ДОСТУП</div><h2>Личный кабинет</h2></div><p>Возможности зависят от роли пользователя.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">03 / ЛИЧНЫЙ ДОСТУП</div><h2>Рабочее пространство</h2></div><p>Набор доступных действий зависит от учётной записи.</p></div>
             <div class="glass-panel workspace-panel">
                 <div id="guest-view" class="workspace-state">
                     <div class="workspace-icon"><i class="bi bi-person-lock"></i></div>
@@ -155,9 +156,9 @@
                         <button class="btn btn-ghost btn-sm" type="button" id="logout-button"><i class="bi bi-box-arrow-right me-2"></i>Выйти</button>
                     </div>
                     <div class="row g-3">
-                        <div class="col-md-4"><div class="profile-cell"><span>Логин</span><strong id="profile-username">-</strong></div></div>
-                        <div class="col-md-4"><div class="profile-cell"><span>Роль</span><strong id="profile-role">-</strong></div></div>
-                        <div class="col-md-4"><div class="profile-cell"><span>Учебная группа</span><strong id="profile-group">-</strong></div></div>
+                        <div class="col-md-4"><div class="profile-cell"><span>Логин</span><strong id="profile-username">—</strong></div></div>
+                        <div class="col-md-4"><div class="profile-cell"><span>Роль</span><strong id="profile-role">—</strong></div></div>
+                        <div class="col-md-4"><div class="profile-cell"><span>Учебная группа</span><strong id="profile-group">—</strong></div></div>
                     </div>
                     <div class="profile-edit mt-4">
                         <form id="profile-form" class="row g-2 align-items-end">
@@ -186,15 +187,15 @@
         </section>
 
         <section class="container content-section" id="analytics">
-            <div class="section-heading"><div><div class="section-kicker">06 / ПОКАЗАТЕЛИ</div><h2>Статистика проекта</h2></div><p>Значения обновляются из базы данных.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">06 / ПОКАЗАТЕЛИ</div><h2>Статистика проекта</h2></div><p>Показатели рассчитываются по данным, сохранённым в этом браузере.</p></div>
             <div class="row g-3" id="public-analytics">
-                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Участники команды</span><strong id="analytics-team">-</strong><small>Состав проектной группы</small></div></div>
-                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Аккаунты</span><strong id="analytics-users">-</strong><small>Активные учётные записи</small></div></div>
-                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Записи блога</span><strong id="analytics-posts">-</strong><small>Опубликованные этапы</small></div></div>
-                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Модули</span><strong id="analytics-modules">-</strong><small>Части системы</small></div></div>
+                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Участники команды</span><strong id="analytics-team">—</strong><small>Состав проектной группы</small></div></div>
+                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Аккаунты</span><strong id="analytics-users">—</strong><small>Активные учётные записи</small></div></div>
+                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Записи блога</span><strong id="analytics-posts">—</strong><small>Опубликованные этапы</small></div></div>
+                <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Модули</span><strong id="analytics-modules">—</strong><small>Части системы</small></div></div>
             </div>
             <div class="glass-panel admin-analytics d-none mt-4" id="admin-analytics">
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3"><div><div class="section-kicker">ТОЛЬКО ДЛЯ АДМИНИСТРАТОРА</div><h3 class="h5 mb-0">Дополнительная аналитика</h3></div><span class="status-pill status-success">Данные SQLite</span></div>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3"><div><div class="section-kicker">ТОЛЬКО ДЛЯ АДМИНИСТРАТОРА</div><h3 class="h5 mb-0">Дополнительная аналитика</h3></div><span class="status-pill status-success">Данные браузера</span></div>
                 <div class="row g-4">
                     <div class="col-lg-6"><h4 class="analytics-subtitle">Распределение по ролям</h4><div id="role-chart" class="bar-chart"></div></div>
                     <div class="col-lg-6"><h4 class="analytics-subtitle">Регистрации по месяцам</h4><div id="registration-chart" class="bar-chart"></div></div>
@@ -204,46 +205,39 @@
         </section>
 
         <section class="container content-section" id="blog">
-            <div class="section-heading"><div><div class="section-kicker">07 / ХРОНОЛОГИЯ</div><h2>Блог разработки</h2></div><p>Что команда сделала на каждом этапе.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">07 / ХРОНОЛОГИЯ</div><h2>Блог разработки</h2></div><p>Ключевые этапы работы команды и последние изменения проекта.</p></div>
             <div class="blog-timeline" id="blog-container" aria-live="polite"></div>
         </section>
 
-        <section class="container content-section d-none" id="contributor-panel" hidden>
-            <div class="section-heading"><div><div class="section-kicker">08 / МАТЕРИАЛЫ</div><h2>Добавить материалы</h2></div><p>Раздел доступен участникам команды. Имя и роль для записи блога возьмутся из аккаунта.</p></div>
-            <div class="row g-3">
-                <div class="col-lg-6"><div class="glass-panel admin-form-card"><h3><i class="bi bi-journal-plus me-2"></i>Запись в блог</h3>
-                    <form id="add-blog-form">
-                        <label class="form-label" for="blog-date">Дата или период</label><input id="blog-date" class="form-control" placeholder="29.12.2026" required>
-                        <label class="form-label mt-2" for="blog-title">Заголовок</label><input id="blog-title" class="form-control" maxlength="180" required>
-                        <label class="form-label mt-2" for="blog-text">Что сделано</label><textarea id="blog-text" class="form-control" rows="4" required></textarea>
-                        <button class="btn btn-primary-custom mt-3" type="submit">Опубликовать</button>
-                    </form>
-                </div></div>
-                <div class="col-lg-6"><div class="glass-panel admin-form-card"><h3><i class="bi bi-grid-1x2 me-2"></i>Новый модуль</h3>
-                    <form id="add-module-form">
-                        <label class="form-label" for="mod-title">Название</label><input id="mod-title" class="form-control" maxlength="180" required>
-                        <label class="form-label mt-2" for="mod-desc">Описание</label><textarea id="mod-desc" class="form-control" rows="2" required></textarea>
-                        <label class="form-label mt-2" for="mod-status">Статус</label><select id="mod-status" class="form-select"><option>В проектировании</option><option>В разработке</option><option>Реализован частично</option><option>Реализован</option><option>Запланирован</option></select>
-                        <label class="form-label mt-2" for="mod-features">Функции (каждая с новой строки)</label><textarea id="mod-features" class="form-control" rows="3" placeholder="Поиск по названию&#10;Фильтрация&#10;Сохранение" required></textarea>
-                        <button class="btn btn-primary-custom mt-3" type="submit">Добавить модуль</button>
-                    </form>
-                </div></div>
-            </div>
-        </section>
-
         <section class="container content-section admin-section d-none" id="admin-panel">
-            <div class="section-heading"><div><div class="section-kicker">09 / УПРАВЛЕНИЕ</div><h2>Панель администратора</h2></div><p>Управление аккаунтами и материалами сайта.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">08 / УПРАВЛЕНИЕ</div><h2 id="admin-panel-title">Управление материалами</h2></div><p id="admin-panel-description">Участники команды могут добавлять записи блога и функциональные модули.</p></div>
             <div class="admin-tabs" role="tablist" aria-label="Разделы панели администратора">
                 <button class="admin-tab active" type="button" data-admin-tab="content">Контент</button>
-                <button class="admin-tab" type="button" data-admin-tab="accounts">Пользователи</button>
-                <button class="admin-tab" type="button" data-admin-tab="screens">Скриншоты</button>
+                <button class="admin-tab admin-only d-none" type="button" data-admin-tab="accounts">Пользователи</button>
+                <button class="admin-tab admin-only d-none" type="button" data-admin-tab="screens">Скриншоты</button>
             </div>
             <div class="admin-tab-panel" id="admin-tab-content">
-                <div class="glass-panel admin-list">
-                    <h3 class="mb-0">Материалы сайта</h3>
-                    <p class="text-secondary small mt-2">Администратор может изменять и удалять записи и модули.</p>
-                    <div id="admin-content-list" class="admin-content-list mt-3"></div>
+                <div class="row g-3">
+                    <div class="col-lg-6"><div class="glass-panel admin-form-card"><h3><i class="bi bi-journal-plus me-2"></i>Новая запись блога</h3>
+                        <form id="add-blog-form">
+                            <div class="row g-2"><div class="col-md-6"><label class="form-label" for="blog-date">Дата или период</label><input id="blog-date" class="form-control" placeholder="29.12.2026" required></div><div class="col-md-6"><label class="form-label" for="blog-role">Роль / направление</label><input id="blog-role" class="form-control" placeholder="Разработчик" required></div></div>
+                            <label class="form-label mt-2" for="blog-title">Заголовок</label><input id="blog-title" class="form-control" maxlength="180" required>
+                            <label class="form-label mt-2" for="blog-authors">Авторы</label><input id="blog-authors" class="form-control" required>
+                            <label class="form-label mt-2" for="blog-text">Описание работы</label><textarea id="blog-text" class="form-control" rows="4" required></textarea>
+                            <button class="btn btn-primary-custom mt-3" type="submit">Опубликовать запись</button>
+                        </form>
+                    </div></div>
+                    <div class="col-lg-6"><div class="glass-panel admin-form-card"><h3><i class="bi bi-grid-1x2 me-2"></i>Новый функциональный модуль</h3>
+                        <form id="add-module-form">
+                            <label class="form-label" for="mod-title">Название</label><input id="mod-title" class="form-control" maxlength="180" required>
+                            <label class="form-label mt-2" for="mod-desc">Описание</label><textarea id="mod-desc" class="form-control" rows="2" required></textarea>
+                            <label class="form-label mt-2" for="mod-status">Статус</label><select id="mod-status" class="form-select"><option>В проектировании</option><option>В разработке</option><option>Реализован частично</option><option>Реализован</option><option>Запланирован</option></select>
+                            <label class="form-label mt-2" for="mod-features">Функции (каждая с новой строки)</label><textarea id="mod-features" class="form-control" rows="3" placeholder="Поиск по названию&#10;Фильтрация&#10;Сохранение" required></textarea>
+                            <button class="btn btn-primary-custom mt-3" type="submit">Добавить модуль</button>
+                        </form>
+                    </div></div>
                 </div>
+                <div class="glass-panel admin-list mt-3"><div class="d-flex justify-content-between align-items-center gap-2"><h3 class="mb-0">Управление материалами</h3><span class="small text-secondary">Редактирование и удаление доступны ниже в карточках</span></div><div id="admin-content-list" class="admin-content-list mt-3"></div></div>
             </div>
             <div class="admin-tab-panel d-none" id="admin-tab-accounts">
                 <div class="row g-3">
@@ -290,7 +284,7 @@
                             <label class="form-label mt-3" for="password-input">Пароль</label><input id="password-input" type="password" class="form-control" autocomplete="current-password" required>
                             <div id="login-error" class="form-message d-none" role="alert"></div>
                             <button class="btn btn-primary-custom w-100 mt-3" type="submit">Войти в аккаунт <i class="bi bi-arrow-right ms-2"></i></button>
-                            <p class="auth-note">Тестовые учётные записи администратора и участников команды указаны в файле <strong>DEMO_ACCOUNTS.txt</strong>.</p>
+                            <p class="auth-note">Это демонстрационные аккаунты. Не используйте здесь пароли от личных сервисов.</p>
                         </form>
                         <form id="register-form" class="auth-form d-none">
                             <label class="form-label" for="register-name">Имя и фамилия</label><input id="register-name" class="form-control" maxlength="100" required>
@@ -312,6 +306,6 @@
     <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="app-toast" class="toast app-toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body"><i class="bi bi-info-circle me-2"></i><span id="toast-message"></span></div></div></div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="/app.js?v=20261229-2"></script>
+    <script src="./app.js"></script>
 </body>
 </html>
