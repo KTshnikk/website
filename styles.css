@@ -167,3 +167,7 @@ textarea.form-control { min-height: 90px; }
 @media (max-width: 420px) {
     .hero-actions .btn { width: 100%; }.hero-meta { display: grid; }.visual-coordinates { display: none; }.fact-row { gap: 9px; }.fact-row span, .fact-row strong { font-size: .7rem; }.admin-tabs { display: grid; grid-template-columns: repeat(3, 1fr); }.admin-tab { padding: 8px 5px; font-size: .72rem; }
 }
+
+
+.storage-note { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; margin-bottom: 4px; padding: 13px 16px; border: 1px solid rgba(6,182,212,.18); border-radius: 12px; color: #8fa0b7; background: rgba(6,182,212,.045); font-size: .75rem; line-height: 1.65; }
+.storage-note i { margin-top: 2px; color: var(--accent-cyan); flex: 0 0 auto; }
