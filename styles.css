@@ -134,6 +134,14 @@ textarea.form-control { min-height: 90px; }
 .screenshot-card { height: 100%; overflow: hidden; border: 1px solid var(--border-color); border-radius: 16px; background: rgba(15,23,42,.58); }
 .screenshot-image-wrap { height: 190px; overflow: hidden; background: #101a2d; }.screenshot-image-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .3s ease; }.screenshot-card:hover img { transform: scale(1.025); }
 .screenshot-copy { padding: 16px 18px; }.screenshot-copy h3 { margin-bottom: 5px; font-size: .94rem; font-weight: 690; }.screenshot-copy p { margin: 0; color: #8d9bb0; font-size: .77rem; }
+
+.training-video-panel { padding: 16px; overflow: hidden; }
+.training-video-wrap { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 13px; background: #020617; }
+.training-video-wrap video { display: block; width: 100%; height: 100%; object-fit: contain; background: #020617; }
+.training-video-caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; padding: 14px 3px 1px; color: #91a0b6; font-size: .78rem; }
+.training-video-caption i { color: var(--accent-cyan); }
+@media (max-width: 767.98px) { .training-video-panel { padding: 10px; } .training-video-caption { padding: 11px 3px 2px; font-size: .72rem; } }
+
 .empty-state { padding: 29px; border: 1px dashed rgba(148,163,184,.23); border-radius: 15px; color: #8290a5; text-align: center; font-size: .85rem; }.empty-state i { display: block; margin-bottom: 10px; color: #64748b; font-size: 1.6rem; }
 
 .analytics-card { display: flex; flex-direction: column; min-height: 132px; padding: 20px; border: 1px solid var(--border-color); border-radius: 15px; background: rgba(15,23,42,.58); }
@@ -168,6 +176,3 @@ textarea.form-control { min-height: 90px; }
     .hero-actions .btn { width: 100%; }.hero-meta { display: grid; }.visual-coordinates { display: none; }.fact-row { gap: 9px; }.fact-row span, .fact-row strong { font-size: .7rem; }.admin-tabs { display: grid; grid-template-columns: repeat(3, 1fr); }.admin-tab { padding: 8px 5px; font-size: .72rem; }
 }
 
-
-.storage-note { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; margin-bottom: 4px; padding: 13px 16px; border: 1px solid rgba(6,182,212,.18); border-radius: 12px; color: #8fa0b7; background: rgba(6,182,212,.045); font-size: .75rem; line-height: 1.65; }
-.storage-note i { margin-top: 2px; color: var(--accent-cyan); flex: 0 0 auto; }

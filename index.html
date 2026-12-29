@@ -31,6 +31,7 @@
                     <a class="nav-link" href="#team">Команда</a>
                     <a class="nav-link" href="#modules">Модули</a>
                     <a class="nav-link" href="#screenshots">Скриншоты</a>
+                    <a class="nav-link" href="#training">Видео</a>
                     <a class="nav-link" href="#analytics">Статистика</a>
                     <a class="nav-link" href="#blog">Блог</a>
                     <a class="nav-link content-manager-only d-none" href="#admin-panel">Добавить материалы</a>
@@ -94,10 +95,6 @@
             <div class="stat-card"><span class="stat-value" id="stat-users">12</span><span class="stat-label">учётных записей</span></div>
             <div class="stat-card"><span class="stat-value" id="stat-posts">12</span><span class="stat-label">записей в блоге</span></div>
             <div class="stat-card"><span class="stat-value" id="stat-modules">8</span><span class="stat-label">функциональных модулей</span></div>
-        </section>
-
-        <section class="container storage-note" aria-label="Режим работы сайта">
-            <i class="bi bi-info-circle"></i> Сайт размещён на GitHub Pages. Аккаунты, записи блога, модули и скриншоты сохраняются в браузере этого устройства. На других устройствах эти данные не отображаются. Вход и роли здесь нужны только для показа интерфейса. Это не защищённая система авторизации.
         </section>
 
         <section class="container content-section" id="about">
@@ -186,8 +183,24 @@
             <div class="row g-3" id="screenshots-container" aria-live="polite"></div>
         </section>
 
+        <section class="container content-section" id="training">
+            <div class="section-heading"><div><div class="section-kicker">06 / ВИДЕО</div><h2>Тренинг команды</h2></div><p>Запись прохождения тренинга участниками команды.</p></div>
+            <div class="glass-panel training-video-panel">
+                <div class="training-video-wrap">
+                    <video controls preload="metadata" playsinline poster="./videos/training-poster.jpg" aria-label="Видео прохождения тренинга командой">
+                        <source src="./videos/team-training.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает воспроизведение видео.
+                    </video>
+                </div>
+                <div class="training-video-caption">
+                    <span><i class="bi bi-camera-video me-2"></i>Тренинг команды PiN</span>
+                    <span>Продолжительность: 1 мин. 13 сек.</span>
+                </div>
+            </div>
+        </section>
+
         <section class="container content-section" id="analytics">
-            <div class="section-heading"><div><div class="section-kicker">06 / ПОКАЗАТЕЛИ</div><h2>Статистика проекта</h2></div><p>Здесь показано количество записей и аккаунтов, сохранённых в этом браузере.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">07 / ПОКАЗАТЕЛИ</div><h2>Статистика проекта</h2></div><p>Здесь показано количество записей и аккаунтов, сохранённых в этом браузере.</p></div>
             <div class="row g-3" id="public-analytics">
                 <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Участники команды</span><strong id="analytics-team">-</strong><small>Состав проектной группы</small></div></div>
                 <div class="col-md-6 col-lg-3"><div class="analytics-card"><span>Аккаунты</span><strong id="analytics-users">-</strong><small>Активные учётные записи</small></div></div>
@@ -205,12 +218,12 @@
         </section>
 
         <section class="container content-section" id="blog">
-            <div class="section-heading"><div><div class="section-kicker">07 / ХРОНОЛОГИЯ</div><h2>Блог разработки</h2></div><p>Записи о задачах команды и ходе разработки.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">08 / ХРОНОЛОГИЯ</div><h2>Блог разработки</h2></div><p>Записи о задачах команды и ходе разработки.</p></div>
             <div class="blog-timeline" id="blog-container" aria-live="polite"></div>
         </section>
 
         <section class="container content-section admin-section d-none" id="admin-panel">
-            <div class="section-heading"><div><div class="section-kicker">08 / УПРАВЛЕНИЕ</div><h2 id="admin-panel-title">Управление материалами</h2></div><p id="admin-panel-description">Участники команды могут добавлять записи блога и модули. Администратор также управляет аккаунтами и скриншотами.</p></div>
+            <div class="section-heading"><div><div class="section-kicker">09 / УПРАВЛЕНИЕ</div><h2 id="admin-panel-title">Управление материалами</h2></div><p id="admin-panel-description">Участники команды могут добавлять записи блога и модули. Администратор также управляет аккаунтами и скриншотами.</p></div>
             <div class="admin-tabs" role="tablist" aria-label="Разделы панели администратора">
                 <button class="admin-tab active" type="button" data-admin-tab="content">Контент</button>
                 <button class="admin-tab admin-only d-none" type="button" data-admin-tab="accounts">Пользователи</button>
